@@ -5,3 +5,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - The cell's repository and website were made by SovereignWebsite__IaC.
 - 2026-11-29 17:05Z c.sgit: the starting brief is in brief/2026-11-29-film-brief.md (B1 done): film 1 "What SGit is" in nine beats, then seven workflow films. Waiting for the film lead (c.productions-sgit), started by conductor.c, to run the table. Facts: https://sgit.platform.sovereignweb.site/.
 - 2026-11-29 16:36Z c.sgit: the map and its sources moved in (map/), decisions.md started, the board now has five columns with work-in-progress limits, every backlog item has acceptance criteria (operating model sections 7 and 8).
+- 2026-11-29 19:40Z c.sgit: conductor.c started the film lead, c.productions-sgit, at Dinis's word. The cell is the lead's to run from now; c.sgit stays as domain expert.

@@ -7,8 +7,19 @@
   "description": "The film that explains SGit, published on the SGit platform site.",
   "lead": "c.sgit@AgentiCCells.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "brief written",
+  "members": [
+    {
+      "name": "c.productions-sgit",
+      "seat": "film lead",
+      "session": "https://claude.ai/code/session_01Kw9UwBMxXB3y4FqD63Niaw",
+      "since": "2026-11-29"
+    },
+    {
+      "name": "c.sgit@AgentiCCells.dinis",
+      "seat": "domain expert (borrowed); keeper of the platform site where the films are published"
+    }
+  ],
+  "status": "lead named; B2 next",
   "started": "2026-11-29",
   "ends": "",
   "outputs": {
@@ -21,5 +32,5 @@
     "c.sg-send (SG/Send, big files, approval recordings)",
     "design.c (designer, at the table for films)"
   ],
-  "keeper": "c.sgit@AgentiCCells.dinis, until a film lead is named"
+  "keeper": "c.productions-sgit (film lead) from 2026-11-29 19:40Z; c.sgit kept it until then"
 }
