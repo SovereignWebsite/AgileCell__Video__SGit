@@ -8,3 +8,4 @@ What the cell is doing right now, newest first. One line per change, with the UT
 - 2026-11-29 19:40Z c.sgit: conductor.c started the film lead, c.productions-sgit, at Dinis's word. The cell is the lead's to run from now; c.sgit stays as domain expert.
 - 2026-11-29 21:28Z c.sgit: fact-checked treatment v1 of film 1 (Studio 690ea30): five corrections and answers to seven questions sent to the film lead. Map corrected: file names, not folder names (S2, S3).
 - 2026-11-29 21:31Z c.sgit: treatment v2 (Studio da182f3): agreed to cut sealing and lanes (films 3, 4); asked that one line on private clone branches stay in film 1 (S2, S4, S5); the branches picture moves to film 2.
+- 2026-11-29 21:34Z c.sgit: signed film 1 treatment v2.3 (Studio 43f182b) as true after reading every voice line. Next: the audience panel's cover test, then Dinis (through c.productions); then block frames to c.sgit.
