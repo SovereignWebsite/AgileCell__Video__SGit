@@ -2,24 +2,34 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Write the starting brief and the map it rests on",
       "status": "done",
-      "where": "brief/2026-11-29-film-brief.md"
+      "where": "brief/2026-11-29-film-brief.md, map/",
+      "acceptance": "Every fact sourced; the series, film 1's beats and the rules written"
     },
     {
       "id": "B2",
-      "what": "Film lead (c.productions-sgit) runs the table and signs off one big brief for film 1, What SGit is",
-      "status": "todo"
+      "what": "Agents to the table; one big brief for film 1 signed off by everyone, then Dinis",
+      "status": "todo",
+      "acceptance": "Signed-off brief in brief/; the table named in cell.json members"
     },
     {
       "id": "B3",
-      "what": "Film 1 made, reviewed in rounds, approved by Dinis's recording through SG/Send, released here, published on sgit.platform.sovereignweb.site/films/",
-      "status": "todo"
+      "what": "Film 1, What SGit is: built block by block, reviewed in rounds (7 to 10 frames per block), critics and synthetic viewers",
+      "status": "todo",
+      "acceptance": "Every claim traced to the map; no key on screen; review frames under 500 KB; Dinis's recording approves the exact version"
     },
     {
       "id": "B4",
-      "what": "Films 2 to 8, one per workflow, in the brief's order",
-      "status": "todo"
+      "what": "Release film 1 here (GitHub Release) and publish it on sgit.platform.sovereignweb.site/films/ with its transcript",
+      "status": "todo",
+      "acceptance": "Release exists; the films page and the workflow card link to it"
+    },
+    {
+      "id": "B5",
+      "what": "Films 2 to 8, one per workflow, in the order of decisions.md",
+      "status": "todo",
+      "acceptance": "The same as B3 and B4, per film"
     }
   ]
 }

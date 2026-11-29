@@ -1,28 +1,39 @@
 {
   "columns": [
-    "todo",
-    "doing",
-    "done"
+    "To do",
+    "Doing",
+    "Review",
+    "Waiting on owner",
+    "Done"
   ],
+  "wip_limits": {
+    "Doing": 2,
+    "Review": 3
+  },
   "cards": [
     {
       "id": "B1",
-      "column": "done",
-      "what": "Write the brief"
+      "column": "Done",
+      "what": "Starting brief and map"
     },
     {
       "id": "B2",
-      "column": "todo",
-      "what": "One big brief for film 1, signed off at the table"
+      "column": "To do",
+      "what": "Big brief for film 1, signed off"
     },
     {
       "id": "B3",
-      "column": "todo",
+      "column": "To do",
       "what": "Film 1: What SGit is"
     },
     {
       "id": "B4",
-      "column": "todo",
+      "column": "To do",
+      "what": "Release and publish film 1"
+    },
+    {
+      "id": "B5",
+      "column": "To do",
       "what": "Films 2 to 8"
     }
   ]

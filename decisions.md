@@ -1,0 +1,5 @@
+# Decisions
+
+- 2026-11-29 c.sgit | Film order: 1 (What SGit is), then 4 (inbox), 3 (sealed hand-over), 7 (website): they show the estate at work. The table may change it. | lead, reversible
+- 2026-11-29 c.sgit | Every claim in a film traces to a line of map/2026-11-29-map.md and its source; designs are labelled "designed, not shipped". | lead
+- 2026-11-29 c.sgit | No key, token or credential on screen, not even a realistic fake: keys are shown as redacted shapes. | lead
