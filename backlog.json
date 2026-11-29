@@ -3,6 +3,22 @@
     {
       "id": "B1",
       "what": "Write the brief: what the video says, for whom, and how long",
+      "status": "done",
+      "where": "brief/2026-11-29-film-brief.md"
+    },
+    {
+      "id": "B2",
+      "what": "Film lead (c.productions-sgit) runs the table and signs off one big brief for film 1, What SGit is",
+      "status": "todo"
+    },
+    {
+      "id": "B3",
+      "what": "Film 1 made, reviewed in rounds, approved by Dinis's recording through SG/Send, released here, published on sgit.platform.sovereignweb.site/films/",
+      "status": "todo"
+    },
+    {
+      "id": "B4",
+      "what": "Films 2 to 8, one per workflow, in the brief's order",
       "status": "todo"
     }
   ]

@@ -7,8 +7,23 @@
   "cards": [
     {
       "id": "B1",
-      "column": "todo",
+      "column": "done",
       "what": "Write the brief"
+    },
+    {
+      "id": "B2",
+      "column": "todo",
+      "what": "One big brief for film 1, signed off at the table"
+    },
+    {
+      "id": "B3",
+      "column": "todo",
+      "what": "Film 1: What SGit is"
+    },
+    {
+      "id": "B4",
+      "column": "todo",
+      "what": "Films 2 to 8"
     }
   ]
 }
